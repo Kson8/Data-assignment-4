@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+setup_log.txt
+push.bat
+push_log.txt
